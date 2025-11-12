@@ -12,7 +12,7 @@ export class CartItem {
         this.imageUrl = product.imageUrl;
         this.unitPrice = product.unitPrice;
 
-        this.quantity = 10;
+        this.quantity = 1;
     }
 
 }
