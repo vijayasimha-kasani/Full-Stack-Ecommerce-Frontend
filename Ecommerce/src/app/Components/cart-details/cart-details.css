@@ -1,0 +1,6 @@
+.btn-info:hover {
+  background-color: #0dcaf0 !important;  /* brighter cyan */
+  color: white !important;
+  transform: scale(1.05);               /* slight zoom */
+  transition: all 0.2s ease-in-out;     /* smooth effect */
+}

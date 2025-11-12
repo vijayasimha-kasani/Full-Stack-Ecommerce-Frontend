@@ -1,0 +1,5 @@
+.hover-bg-light:hover {
+  text-decoration: none;
+  background-color: #f8f9fa; /* Bootstrap's bg-light */    
+  cursor: pointer;
+}
